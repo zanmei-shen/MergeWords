@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/mergewords/__init__.py
+src/mergewords/app.py
+src/mergewords/docx_utils.py
+src/mergewords/merge.py
+src/mergewords/ui.py
+src/mergewords.egg-info/PKG-INFO
+src/mergewords.egg-info/SOURCES.txt
+src/mergewords.egg-info/dependency_links.txt
+src/mergewords.egg-info/entry_points.txt
+src/mergewords.egg-info/requires.txt
+src/mergewords.egg-info/top_level.txt
+tests/test_merge.py

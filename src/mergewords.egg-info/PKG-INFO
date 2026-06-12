@@ -1,0 +1,32 @@
+Metadata-Version: 2.4
+Name: mergewords
+Version: 0.1.0
+Summary: Merge Word documents into a single .docx file
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: python-docx>=1.2.0
+Provides-Extra: test
+Requires-Dist: pytest>=8.0; extra == "test"
+
+# MergeWords
+
+MergeWords is a small Windows-friendly Python desktop app for combining multiple Word documents into one `.docx` file.
+
+## Status
+
+Initial implementation in progress.
+
+## Run
+
+Install dependencies and launch the app:
+
+```bash
+python -m pip install -e .
+mergewords
+```
+
+## Features
+
+- Select individual `.docx` files or a folder of `.docx` files.
+- Merge documents in alphabetic filename order.
+- Save the combined output as a single `.docx` file.
